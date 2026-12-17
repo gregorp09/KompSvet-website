@@ -1,5 +1,5 @@
 # KompSvet-website
-A test website for a computer and component selling store
+Testna spletna stran računalniškega podjetja
 <h1>REPOSITORIJ</h1>
 
 <h2>Opis projekta</h2>
